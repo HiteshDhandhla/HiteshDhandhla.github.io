@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var roleEl = document.getElementById('hero-role-text');
   var roles = [
     '.NET Full Stack Developer',
+    'Freelance Web Developer',
     'ASP.NET Core Developer',
     'Backend API Developer'
   ];
